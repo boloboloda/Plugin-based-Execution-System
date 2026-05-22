@@ -1,0 +1,16 @@
+# build artifacts
+/pbes
+/plugins/bin/
+
+# runtime state
+/.pbes/
+
+# go tooling
+*.test
+*.out
+coverage.*
+
+# editor
+.DS_Store
+.idea/
+.vscode/
